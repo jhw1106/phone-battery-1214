@@ -1,6 +1,7 @@
-// The Only One Here With Boundaries — what your phone battery thinks of you.
-// Specific, relatable, one line; at most 200 characters,
-// written to /output/entry.txt for the judge.
+// The Only One Here With Boundaries — the battery answers back.
+// Panic-charged to 47% and blamed at midnight, it finally
+// files its one-line complaint, at most 200 characters,
+// written to /output/entry.txt for the judge to weigh.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry =
